@@ -15,7 +15,7 @@ class MainApp extends StatelessWidget {
         appBar: AppBar(
           title: Text('Atelier 2'),
           centerTitle: true,
-          backgroundColor: Colors.blueAccent,
+          backgroundColor: const Color.fromARGB(34, 68, 137, 255),
         ),
          body: Container(
           alignment: Alignment.topCenter,
@@ -28,7 +28,7 @@ class MainApp extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,
-                  color: Colors.blueAccent,
+                  color: const Color.fromARGB(210, 23, 186, 129),
 
                 ), 
                 ),
