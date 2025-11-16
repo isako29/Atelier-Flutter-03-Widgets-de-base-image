@@ -24,8 +24,25 @@ class MainApp extends StatelessWidget {
               SizedBox(height:20),
               Text(
                 'Bienvenue dans cet atelier !',
-        
-        ),
+
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.blueAccent,
+
+                ), 
+                ),
+                SizedBox(height: 20),
+                Image.network(
+                  'https://th.bing.com/th/id/R.4c05384221b17bc0049bc65c113e928c?rik=QIw8cs%2b%2fnhNdkQ&pid=ImgRaw&r=0',
+                  width: 200,
+                  ),
+                  SizedBox(height: 20),
+                  Text(
+                    'Decouvrez comment construire une interface.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(fontSize: 16),
+                    ),
             ],
           ),
 
